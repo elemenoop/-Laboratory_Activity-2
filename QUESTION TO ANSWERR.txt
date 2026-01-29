@@ -1,0 +1,11 @@
+1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+
+I implemented a Library class to maintain organization in one area it includes the library name and a list of books as attributes, along with methods for essential actions like adding, borrowing, and returning books. This organization is logical as it compiles similar elements instead of scattering unrelated functions, and each method performs a particular task, making everything simple and minimalistic.
+
+2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in 
+
+I made a `safe input` function to manage situations where no input is present. The try-except structures handle errors like attempting to borrow a non-existent book or submitting blank names and display user friendly alerts rather than causing the program to crash. Basically, they serve as safety nets that ensure everything operates smoothly, even when users fail to fulfill the asked inputs.
+
+3. Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling
+
+The key problem is that the system fails to monitor who takes out which books, it only removes items upon borrowing and restores them upon return, lacking any documentation. I can resolve this by creating a Member/User class that maintains the borrowed books of each individual, allowing the Library to monitor which member possesses each book.
